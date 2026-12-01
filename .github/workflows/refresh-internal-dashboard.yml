@@ -1,0 +1,51 @@
+# -----------------------------------------------------------------------------
+# (C) Crown copyright Met Office. All rights reserved.
+# The file LICENCE, distributed with this code, contains details of the terms
+# under which the code may be used.
+# -----------------------------------------------------------------------------
+# Send the `public-issues-updated` repository dispatch event to 
+# simulation-systems-internal
+
+name: Refresh internal dashboard
+
+on:
+  issues:
+    types:
+      - opened
+      - edited
+      - reopened
+      - closed
+      - deleted
+      - labeled
+      - unlabeled
+      - assigned
+      - unassigned
+      - transferred
+      - field_added
+      - field_removed
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  notify:
+    if: github.repository == 'MetOffice/simulation-systems'
+    runs-on: ubuntu-slim
+    steps:
+      - name: Create dashboard dispatch token
+        id: app-token
+        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        with:
+          client-id: ${{ vars.DASHBOARD_APP_CLIENT_ID }}
+          private-key: ${{ secrets.DASHBOARD_APP_PRIVATE_KEY }}
+          owner: MetOffice
+          repositories: simulation-systems-internal
+          permission-contents: write
+
+      - name: Request dashboard refresh
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: >-
+          gh api --method POST
+          repos/MetOffice/simulation-systems-internal/dispatches
+          -f event_type=public-issues-updated     

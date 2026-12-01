@@ -60,7 +60,7 @@ groups, and that you can specify more than one at once, e.g.
 |                    | team.                                                    |
 +--------------------+----------------------------------------------------------+
 | all                | The complete test suite, including all longer runs and   |
-|                    | less commonly used utilites. This is run automatically   |
+|                    | less commonly used utilities. This is run automatically  |
 |                    | every week and monitored by the SSD team. All            |
 |                    | :ref:`KGO <kgo>` changing PRs need to run this group.    |
 +--------------------+----------------------------------------------------------+
@@ -96,7 +96,7 @@ by the Meto EX machines. To run on here, users should follow the process laid
 out in the Monsoon User Guide. This involves logging onto the ``cazccylc1``
 server to launch jobs.
 
-The UM test suite is set up to run on Monsoon with Cylc 8 by running,
+The UM test suite is set up to run on Monsoon with Cylc by running,
 
 .. code-block:: shell
 
