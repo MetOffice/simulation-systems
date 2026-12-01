@@ -28,21 +28,21 @@ Other Repositories
    * moci
    * mule (if not already done as part of a release)
    * shumlib (if not already done as part of a release)
+   * gcom (if not already done as part of a release)
 
-4. Apply a Simulation Systems release tag to each of:
+4. Apply a Simulation Systems release tag to each of the following. The tag
+   should be added to the stable branch if one exists.
 
-   * ukca
-   * casim
-   * socrates
-   * moci
-   * um_aux
-   * socrates-spectral
-   * gcom
-   * rose_picker
-   * mule (if not already done as part of a release)
-   * shumlib (if not already done as part of a release)
+   * `ukca <https://github.com/MetOffice/ukca>`_ and create a new release with release notes
+   * `casim <https://github.com/MetOffice/casim>`_ and create a new release with release notes
+   * `socrates <https://github.com/MetOffice/socrates>`_ and create a new release with release notes
+   * `moci <https://github.com/MetOffice/moci>`_ and create a new release with release notes
+   * `gcom <https://github.com/MetOffice/gcom>`_ (if not already done as part of a release)
+   * `mule <https://github.com/MetOffice/mule>`_ (if not already done as part of a release)
+   * `shumlib <https://github.com/MetOffice/shumlib>`_ (if not already done as part of a release)
+   * `um_aux <https://github.com/MetOffice/um_aux>`_
+   * `socrates-spectral <https://github.com/MetOffice/socrates-spectral>`_
+   * `rose_picker <https://github.com/MetOffice/rose_picker>`_
 
-5. Send an email to all repository owners to let them know that the repository has
-been tagged.
-
-
+5. Send an email to all repository owners to let them know that the repository
+   has been tagged.

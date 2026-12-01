@@ -84,7 +84,10 @@ separate PR first if not.
 
 * The **developer** should open a PR directly in the MetOffice repository by
   going to the Pull Requests tab and selecting the New Pull Request button.
-  Target the ``stable`` branch.
+  Target the ``stable`` branch. Github will request a review from all relevant
+  code owners (which may be many for large releases). There is no need to wait
+  for approvals, but leave a comment advising owners there is no requirement to
+  complete a review.
 
   .. image:: images/gh_screenshots/main_stable_light.png
     :class: only-light border

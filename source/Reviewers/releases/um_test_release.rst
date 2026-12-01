@@ -82,11 +82,13 @@ Copying the metadata and upgrade macros to the um_meta branch
 The next step is to move the macros and metadata into the meta branch. The
 metadata will have been created already by the release script. For each of the
 ``um-atmos``, ``um-fcm-make`` and ``um-createbc`` metadata sections, move the
-new ``vnX.Y`` directory into the ``um_meta`` clone, eg.
+new ``vnX.Y`` directory and ``versionXXX_YYY.py`` file into the ``um_meta``
+clone, eg.
 
 .. code-block:: shell
 
     mv rose-meta/um-atmos/vnX.Y /path/to/meta_clone/um-atmos/
+    mv rose-meta/um-atmos/versionsXXX_YYY.py /path/to/meta_clone/um-atmos/
     cd /path/to/meta_clone
     git add um-atmos/vnX.Y
 
@@ -103,10 +105,8 @@ Commit the changes to both the UM and Meta branches.
 Installing Ctldata, Utilities and Prebuilds
 -------------------------------------------
 
-These steps are all done as umadmin
-
-Take a copy of the ``um`` and ``um_meta`` branches. umadmin can only access the
-mirrors so this may be more easily done by copying your own clones.
+These steps are all done as umadmin. Login, and move into your um clone. Ensure
+the ``dependencies.yaml`` entry for um_meta is pointing at your um_meta clone.
 
 First check that the upgrade has gone successfully and the new install will
 appear in the correct place. Do this by running,

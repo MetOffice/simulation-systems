@@ -56,16 +56,6 @@ Checking Metadata and Rose Apps
     just involve moving sections of meta-data to be in the correct
     alphabetical order.
 
-    .. important::
-
-      `UM:#1824
-      <https://code.metoffice.gov.uk/trac/um/ticket/1824>`__ added comments
-      for some additional triggers ([43853]) to circumvent a bug in Rose.
-      Running config-dump will move the location of these comments to the
-      bottom of the that item's metadata. Check for any moved references
-      to "issue 2107" (there should be 4 of them) and put them back in the
-      right places by hand, by referring to an unaltered copy of ``main``.
-
 * Check rose-stem meets the Rose standards: run ``rose config-dump -C
   rose-stem/app``. The version upgrade macro should have reformatted all the
   atmos and fcm-make apps, so they should be correct. Are there any other
@@ -102,8 +92,8 @@ Copying the metadata and upgrade macros to the um_meta branch
 The next step is to move the macros and metadata into the meta branch. The
 metadata will have been created already by the release script. For each of the
 ``um-atmos``, ``um-fcm-make`` and ``um-createbc`` metadata sections (there is
-no need to edit the um-crmstyle metadata), move the new ``vnX.Y`` directory
-into the ``um_meta`` clone, eg.
+no need to edit the um-crmstyle metadata), move the new ``vnX.Y`` directory and
+``versionsXXX_YYY.py`` file into the ``um_meta`` clone, eg.
 
 .. code-block:: shell
 
