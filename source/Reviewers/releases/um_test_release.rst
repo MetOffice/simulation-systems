@@ -105,23 +105,20 @@ Commit the changes to both the UM and Meta branches.
 Installing Ctldata, Utilities and Prebuilds
 -------------------------------------------
 
-These steps are all done as umadmin. Login, and move into your um clone. Ensure
-the ``dependencies.yaml`` entry for um_meta is pointing at your um_meta clone.
+Ensure in the UM ``dependencies.yaml`` file, the entry for um_meta is pointing
+at your um_meta clone.
 
 First check that the upgrade has gone successfully and the new install will
-appear in the correct place. Do this by running,
+appear in the correct place. Do this by running the following in your clone,
 
 .. code-block:: shell
 
     cylc vip -z g=install -S CENTRAL_INSTALL=false -S USE_EXAB=true -n umX.Y_test_release ./rose-stem
 
 and check that ``cylc_run/<working_copy_name>/runN/share/vnX.Y`` exists and is
-the new version number. If that has worked, change the ``CENTRALL_INSTALL`` flag
-to true and rerun,
+the new version number.
 
-.. code-block:: shell
-
-    cylc vip -z g=install -S CENTRAL_INSTALL=true -S USE_EXAB=true -n umX.Y_test_release ./rose-stem
+Now login as umadmin
 
 Navigate to the input data directory on azure spice
 (``$UMDIR/standard_jobs/inputs``) and run the following command which copies
