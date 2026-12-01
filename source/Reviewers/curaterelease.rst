@@ -156,32 +156,29 @@ up until the :ref:`Tag <tagging>` final step.
 * More than one release candidate tag may be added to the release branch during
   testing.
 
-  * For each new release candidate tag, a new Pull Request shall be raised to
-    ``main`` to merge in any additions made to the release branch.
-
 * Once a release candidate has completed adoption evaluation then any remaining
-  changes shall be sent to ``main`` via a Pull Request.
-* The release is finalised using the release branch:
+  changes shall be sent to ``stable`` via a Pull Request.
+
+  * This then represents a :ref:`Hot Fix Release <hotfix>`
+  * As such, these changes will also be included in the ``main`` branch
+    using the :ref:`hotfix` process.
+
+* The release is finalised using the ``stable`` branch:
 
   * Internal version identifiers updates
   * Release Tagged :ref:`Tag <tagging>` the release.
+  * The ``release`` branch is then no longer required and
+    may be subsequently deleted.
+
+* If a release candidate completely fails adoption testing then:
+
+  * specific commits shall be removed from the ``stable`` && ``main`` branches.
 
 Release Patch Releases
 """"""""""""""""""""""
 
-With a release branch, it is possible to manage specific-release patch releases.
-
-This involves back porting a change from ``main`` onto the release branch, then
-preparing a new release.
-
-This patch release would only contain the original release and the back-ported
-features.
-
-This process should only be undertaken in exceptional circumstances, in general
-release branches shall not be used to provide patch releases.
-
-This would only be allowed via a specific exemption process, negotiated with
-the Simulation Systems Team.
+Once a release is published and the ``release`` branch removed, then
+no further patch releases relatvie to that release may be created.
 
 .. _releaseBranch:
 
@@ -196,6 +193,8 @@ Release Branch Protection Rules
 
 * No new features shall be added to the release branch.
 * No macros may be added to the release branch.
+
+.. _hotfix:
 
 Hotfix Release
 --------------
