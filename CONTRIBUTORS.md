@@ -4,3 +4,4 @@
 | -------------- | --------------- | ----------- | ---------- |
 | yaswant        | Yaswant Pradhan | Met Office  | 2026-07-17 |
 | oliver-sanders | Oliver Sanders  | Met Office  | 2026-11-24 |
+| ericaneininger | Erica Neininger | Met Office  | 2026-11-30 |
