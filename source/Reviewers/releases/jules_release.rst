@@ -155,7 +155,7 @@ instructions.
 The user guide contains release notes for each JULES version which should
 detail any major commits.
 
-#. Create a new file at ``user_guide/doc/source/release_notes/JULESX-X.rst``,
+#. Create a new file at ``doc/source/release_notes/JULESX-X.rst``,
    probably by copying from a previous release
 #. Go through the ``main`` commits since the last release and decide whether the
    change is worth noting
@@ -163,11 +163,11 @@ detail any major commits.
 #. For some large commits, it is worth contacting the original author for a few
    sentences
 #. Add the new file to the contents, at the top -
-   ``user_guide/doc/source/release_notes/contents.rst``
-#. Update the version number in ``docs/user_guide/source/conf.py`` and check
-   the copyright variable is correct.
+   ``doc/source/release_notes/contents.rst``
+#. Update the version number in ``docs/source/conf.py`` and check
+   the copyright variable contains the current year.
 
-To build the docs, move into the ``user_guide/doc`` directory. At meto,
+To build the docs, move into the ``doc`` directory. At meto,
 ``module load scitools`` will also need to have been run.
 
 .. code-block:: shell
