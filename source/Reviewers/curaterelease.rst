@@ -10,23 +10,20 @@ Curating a Release
 .. toctree::
     :maxdepth: 1
 
-    releases/um_test_release
-    releases/partner_testing
     releases/software_stack
     releases/release_notes
+    releases/partner_testing
     releases/shumlib_release
     releases/mule_release
     releases/other_repos
     releases/jules_release
     releases/um_main_release
-    releases/lfric_apps_release
+    releases/lfric_release
     releases/standard_suites
     releases/stash_browser
     releases/umdp_release
     releases/milestones
-    releases/wiki_pages
     releases/shared_accounts
-    releases/updating_prebuilds
 
 .. _reference-tagging:
 
@@ -185,133 +182,3 @@ Tags and Releases
   * Follow the instructions for :ref:`release_notes`.
   * Then ``Publish release``.
 
-
-Pre-Release
------------
-
-:ref:`UM Test Release<um_test_release>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-The point of the test release is to test the release system/process works
-before we have to do it for real. Typically aim for 1-2 weeks before release
-day. However, before a test release can be done, all changes to fcm-make
-config files, major rose-stem changes (things like basic upgrade macro or KGO
-updates don't necessarily need to be included) and modifications to the
-release_new_version.py script need to be on ``main``, so this will cause some
-variation as to when the test release is done from release to release.
-
-
-:ref:`Partner Testing<partner_testing>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-All source code changes must be on ``main`` along with any rose-stem changes that
-affect multiple sites before partner testing can start. Ideally the test
-release will also have been completed.
-
-
-:ref:`Software Stack<software_stack>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-Any potential changes to platform software stacks
-
-
-:ref:`Release Notes <release_notes>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-These should be prepared just before the release, ready to be included with
-each release.
-
-
-Main Release
-------------
-
-:ref:`Shumlib Release<shumlib_release>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-All shumlib PRs
-
-
-:ref:`Mule Release<mule_release>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-All mule PRs, Shumlib release (if required), UM release (to actually
-install)
-
-
-:ref:`Tag Other Repositories<small_repo_release>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-All PRs for each repository.
-
-
-:ref:`Jules Release <jules_release>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-Partner Testing, All Jules PRs committed
-
-
-:ref:`UM Main Release<um_main_release>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-All UM PRs, Test Release, Partner Testing, Jules Release
-
-
-:ref:`LFRic Apps Release<lfric_apps_release>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-All LFRic PRs (Apps + Core), Jules Release
-
-
-Post Release Tasks
-------------------
-
-:ref:`Updating Standard Suites <standard_suites>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-UM + Apps Releases
-
-
-:ref:`Stash Browser <stash_browser>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-UM Release
-
-
-:ref:`UMDP Release <umdp_release>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-UM Release, Standard Suites Upgrade
-
-
-:ref:`Milestones and Projects <milestones>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-All Releases
-
-
-:ref:`Standard Jobs and Wiki Pages <wiki_pages>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-UM + Apps Releases
-
-
-:ref:`GitHub and Shared Account Permissions <shared_accounts>`
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-**Dependencies**
-None

@@ -9,6 +9,9 @@
 UM Main Release
 ===============
 
+**Dependencies**
+All UM PRs, Partner Testing, Jules Release, Other Repos Tagged
+
 Create Branches
 ---------------
 
@@ -118,6 +121,8 @@ Commit the changes to both the UM and Meta branches.
 Update the UM Module
 --------------------
 
+This step needs to be done as umadmin.
+
 The UM external libraries on azspice are loaded with a ``um`` module, with two
 module load commands in ``rose-stem/site/meto/family-azspice.cylc``.
 
@@ -125,6 +130,24 @@ The module for this file lives in ``$UMDIR/modules/modulefiles/um``. If there
 isn't already a new modulefile for this release then copy the previous one,
 updating the name and a few examples of the release number inside. Then update
 the module load commands in ``family-azspice.cylc``.
+
+
+Update the standard inputs
+--------------------------
+
+This step needs to be done as umadmin and repeated on Azspice, EXAB, EXCD, EXZ.
+
+Move to ``$UMDIR/standard_jobs/inputs``. Rename the inputs directory to the new
+version number and symlink it to the previous version. Do this all on one line
+to minimise any glitches during the rename:
+
+.. code-block:: shell
+
+    mv vn11.5 vn11.6 ; ln -s vn11.6 vn11.5
+
+replacing for the old and new versions relevant to the current release. Take
+care, the order of the versions is different in each command. Double check that
+the symlink chain remains valid.
 
 
 Final Checks
@@ -155,16 +178,6 @@ Preparing to Test
 
     When referring to **all** platforms below, this means Azure Spice, EXAB,
     EXCD, EXZ
-
-* Check that a ``$UMDIR/standard_jobs/inputs/vnX.Y`` input data directory
-  exists in UMDIR on **all** platforms - this should have been done as part of
-  the test release.
-
-  * If not, rename the inputs directory ``$UMDIR/standard_jobs/inputs/vnX.Y``
-    to the new version number and be sure to symlink the previous version to
-    it. Do this all on one line to minimise any glitches during the rename.
-    This needs to be repeated on all platforms. i.e. to update from vn11.5
-    to vn11.6 one would run, ``mv vn11.5 vn11.6; ln -s vn11.6 vn11.5``.
 
 * For the rose_ana tasks to pass new KGO also needs to be generated for the new
   version, since you are about to run the ``all`` group test anyway you should
@@ -361,6 +374,8 @@ Now run the central install group,
 .. code-block:: shell
 
     cylc vip -z g=ex1a_install -S CENTRAL_INSTALL=true -S USE_MIRRORS=true -n umx.y_install ./rose-stem
+
+Suites can be controlled on Monsoon via the ``cylc tui``.
 
 Finally we need to install the kgo for the release. Do this by running the
 ``ex1a`` group. Once that is finished, run the kgo install script(sourced from
