@@ -9,6 +9,9 @@
 Repo and Shared Accounts Permissions
 ====================================
 
+**Dependencies**
+None
+
 Modify SSD Team GitHub Permissions:
 
 * https://github.com/orgs/MetOffice/teams/ssdteam

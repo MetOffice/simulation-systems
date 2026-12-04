@@ -9,6 +9,9 @@
 Stash Browser
 =============
 
+**Dependencies**
+UM Release
+
 * Get a copy of the UM at release and from the top level run,
 
   .. code-block::

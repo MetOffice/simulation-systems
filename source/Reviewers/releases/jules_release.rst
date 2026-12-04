@@ -9,6 +9,9 @@
 Jules Release
 =============
 
+**Dependencies**
+Partner Testing, All Jules PRs committed
+
 Pre Release Changes
 -------------------
 

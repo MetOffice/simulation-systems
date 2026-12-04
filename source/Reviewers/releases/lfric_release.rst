@@ -4,10 +4,13 @@
     under which the code may be used.
    -----------------------------------------------------------------------------
 
-.. _lfric_apps_release:
+.. _lfric_release:
 
-LFRic Apps Release
-==================
+LFRic Release
+=============
+
+**Dependencies**
+All LFRic PRs (Apps + Core), Jules Release, Other Repos Tagged
 
 LFRic Inputs KGO Install
 ------------------------
@@ -47,12 +50,13 @@ LFRic Release
 * Move into the lfric apps clone
 * Run the release script,
   ``$UMDIR/SimSys_Scripts/lfric_macros/release_lfric.py -o A.B -v X.Y -t
-  TTTT -c /path/to/core``
+  TTTT -c /path/to/core -j J.K``
 
   * ``A.B`` - the previous version
   * ``X.Y`` - the new version
   * ``TTTT`` - the apps release issue number
   * ``/path/to/core`` - path to the lfric core clone
+  * ``J.K`` - the JULES version number (this needs to have already been tagged)
 
 * Check the output looks sensible. It should:
 

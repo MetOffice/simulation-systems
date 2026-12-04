@@ -9,6 +9,9 @@
 Scientific Software Stack Update
 ================================
 
+**Dependencies**
+Any potential changes to platform software stacks
+
 * The scientific software stack used for the UM rose-stem is in
   ``rose-stem/site/meto/variables.cylc`` file and in ``admin/search_stash.sh``
 * Decide whether this needs updating - using the latest production scitools
