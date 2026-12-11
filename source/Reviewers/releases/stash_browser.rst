@@ -18,7 +18,7 @@ Stash Browser
   substituting the version for ``XXY``. This will create a directory named ``UMXXY_STASHweb`` containing the stash browser files.
 * Login as the UM shared account
 * Copy the ``UMXXY_STASHweb`` directory created earlier to ``$UMDIR/public_html/stash/version/XX.Y``
-* Edit both ``$UMDIR/public_html/stash.html`` and ``$UMDIR/public_html/stashtech.html`` adding a link to the new stash browser directory.
+* Edit both ``$UMDIR/public_html/stash/index.html`` adding a link to the new stash browser directory.
 * Check everything looks right at https://wwwspice/~umadmin/stashtech.html & https://wwwspice/~umadmin/stash.html
 * If everything looks correct, the stash browser has been successfully updated.
 
