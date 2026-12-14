@@ -91,6 +91,9 @@ Optional - Adding the MetOffice Mirror Bot
 
 .. important::
 
+    The git mirrors should be treated as read-only. If you are looking to
+    develop changes, then cloning from github is more appropriate.
+
     While this step is optional, the suggested approach for extracting code for
     scientific suites uses these Git Mirrors. If you are likely to use branches
     in these suites, then this step is recommended.

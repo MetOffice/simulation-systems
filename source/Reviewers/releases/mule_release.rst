@@ -9,6 +9,10 @@
 Mule Release
 ============
 
+**Dependencies**
+All mule PRs, Shumlib release (if required), UM release (to actually
+install)
+
 .. note::
 
     Additional details for the shumlib/mule releases can be seen `here

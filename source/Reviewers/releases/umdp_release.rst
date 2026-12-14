@@ -9,6 +9,9 @@
 UMDP Release
 ============
 
+**Dependencies**
+UM Release, Standard Suites Upgrade
+
 * Ensure you have a :ref:`fork <forking>` of both ``um_doc`` repository, and
   that the ``main`` branch is up to date with the upstream repository.
 * In a clone of this fork, :ref:`create a branch <create_branch>` using the

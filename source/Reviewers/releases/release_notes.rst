@@ -9,6 +9,11 @@
 Release Notes
 =============
 
+**Dependencies**
+These should be prepared just before the release, ready to be included with
+each release.
+
+
 Release notes are included in each repository that has a release. An overarching
 set of release notes in also included in the simulation-systems wiki pages.
 
