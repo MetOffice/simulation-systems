@@ -9,7 +9,7 @@
 Stash Browser
 =============
 
-* Get a copy of the UM at release and from the top level run,
+* Get a copy of the UM at release and from the top level run the following command, replacing XXY with the target version number:
 
   .. code-block::
 
