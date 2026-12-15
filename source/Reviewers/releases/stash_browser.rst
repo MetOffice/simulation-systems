@@ -9,7 +9,7 @@
 Stash Browser
 =============
 
-* Get a copy of the UM at release and from the top level run the following command, replacing XXY with the target version number:
+Get a copy of the UM at release and from the top level run the following command, replacing XXY with the target version number:
 
   .. code-block::
 
@@ -17,6 +17,7 @@ Stash Browser
 
 
 This generates a ``UMXXY_STASHweb`` directory containing the STASH browser files. Next, complete the deployment using these steps:
+
 * Login to the ``umadmin`` shared account
 * Copy the contents of ``UMXXY_STASHweb/`` into ``$UMDIR/public_html/stash/version/XX.Y``
 * Update ``$UMDIR/public_html/stash/index.html`` by adding a link to the new version directory.

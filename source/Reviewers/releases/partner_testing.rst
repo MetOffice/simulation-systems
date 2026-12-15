@@ -9,6 +9,11 @@
 Partner Testing
 ===============
 
+**Dependencies**
+All source code changes must be on ``main`` along with any rose-stem changes that
+affect multiple sites before partner testing can start. Ideally the test
+release will also have been completed.
+
 This is intended to allow partners to determine if there are any undetected
 problems with the head of the UM ``main`` (and its dependencies) before the
 release process gets started in earnest.

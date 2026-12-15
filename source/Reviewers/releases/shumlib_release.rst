@@ -9,6 +9,9 @@
 Shumlib Release
 ===============
 
+**Dependencies**
+All shumlib PRs
+
 .. note::
 
     Additional details for the shumlib/mule releases can be seen `here

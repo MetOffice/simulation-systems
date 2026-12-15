@@ -9,6 +9,9 @@
 Standard Suites
 ===============
 
+**Dependencies**
+UM + Apps Releases
+
 UM Standard Suites
 ------------------
 
