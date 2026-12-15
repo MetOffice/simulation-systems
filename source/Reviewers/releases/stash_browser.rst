@@ -16,7 +16,7 @@ Stash Browser
     ./admin/stashbrowser/stashweb -i rose-meta/um-atmos/HEAD/etc/stash/STASHmaster/STASHmaster_A -o UMXXY_STASHweb
 
 
-* This generates a ``UMXXY_STASHweb`` directory containing the STASH browser files. Next, complete the deployment using these steps:
+This generates a ``UMXXY_STASHweb`` directory containing the STASH browser files. Next, complete the deployment using these steps:
 * Login to the ``umadmin`` shared account
 * Copy the contents of ``UMXXY_STASHweb/`` into ``$UMDIR/public_html/stash/version/XX.Y``
 * Update ``$UMDIR/public_html/stash/index.html`` by adding a link to the new version directory.
