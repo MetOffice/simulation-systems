@@ -214,6 +214,31 @@ To create a branch and switch to it from the command line, the syntax is,
     fcm branch origin. This can be done by filling in `<start_point>` in the
     commands above.
 
+Targeting a Release Candidate
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If you are developing a change which is specifically a bug fix targeting a release candidate,
+then your branch must use the official release candidate branch as its `<start_point>`.
+
+This branch will exist, if available, in the ``MetOffice`` organisation repository on Github.
+The branch will be named for the release candidate, e.g. ``vn4.0_rc``.
+
+Only changes which adhere to :ref:`Release Branch Protection Rules <releaseBranch>` shall
+be accepted for changes to the release branch.
+
+When raising a Pull Request for such a change, ensure that the `target branch` for the
+Pull Request is the identical release branch.
+
+It is important that the branch trageting the release candidate only has commits directly
+addressing the bug fix on it.
+Do not try to target a branch from ``main`` nor ``stable`` at the release branch and
+do not include any changes merged in from ``main``.
+The release branch needs a clean commit history.
+
+Once accepted onto a release branch, then changes will be propagated in a managed way
+to ``main`` and ``stable`` by release management.
+
+
 Developing a Change
 -------------------
 
