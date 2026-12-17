@@ -41,9 +41,8 @@ following syntax,
   repositories will be accessed via ssh. If set to ``true``, local GitHub
   mirrors will be used instead. This is recommended particularly for shared
   accounts.
-* ``-n name_of_suite`` - The new test suites will name themselves after the
-  directory containing the test suite. This is optional - see the tip box below
-  for the default naming scheme.
+* ``-n name_of_suite`` - The name of the test suite workflow. This is optional -
+  see the tip box below for the default naming scheme.
 * ``/path/to/rose-stem`` - The path to the rose-stem directory must be specified
   if not launching from in that directory.
 
